@@ -69,3 +69,7 @@ coverage/
 # Optional: local temp files
 .tmp/
 tmp/
+
+# Ignore sensitive docs
+IMPLEMENTATION_SUMMARY.md
+SECURITY_RECOMMENDATIONS.md
